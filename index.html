@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://manognyachindam.com">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%A0%3C/text%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Manognya Chindam","url":"https://manognyachindam.com","jobTitle":"DevOps Engineer","worksFor":{"@type":"Organization","name":"Affinsys AI"},"address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressCountry":"IN"},"sameAs":["https://github.com/manognya-chindam","https://linkedin.com/in/manognya-chindam"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Manognya Chindam","url":"https://manognyachindam.com","jobTitle":"DevOps Engineer","worksFor":{"@type":"Organization","name":"Affinsys AI"},"address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressCountry":"IN"},"sameAs":["https://github.com/manognyachindam-14","https://linkedin.com/in/manognya-chindam"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -263,7 +263,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <div class="proj-flow"><b>Signal</b> → <b>Triage agent</b> → <b>Cited diagnosis</b> → <b>Human approval</b> → <b>Remediation</b></div>
         <p class="proj-desc">Multi-agent system that triages Kubernetes incidents from Prometheus/ELK signals, diagnoses root cause with cited evidence, and gates every remediation behind human approval. An eval harness scores diagnosis and remediation accuracy, and the agent's own tool-call latency and success rate are tracked in Prometheus.</p>
         <details class="case"><summary>Design and evaluation</summary><div class="row"><b>Problem</b><span>Incident triage means correlating Prometheus metrics, ELK logs and deploy history by hand while an outage is running.</span></div><div class="row"><b>Design</b><span>A LangGraph workflow with separate triage, evidence, diagnosis and remediation steps. Each diagnosis cites its signals, and write actions are blocked until a human approves.</span></div><div class="row"><b>Trade-off</b><span>The approval gate adds a human step to every fix, trading some speed for safety on a live cluster.</span></div><div class="row"><b>Labeled incidents</b><span data-fill="k8s_set"></span></div><div class="row"><b>Diagnosis accuracy</b><span data-fill="k8s_dx"></span></div><div class="row"><b>Remediation accuracy</b><span data-fill="k8s_rem"></span></div><div class="row"><b>p95 tool-call latency</b><span data-fill="k8s_lat"></span></div><div class="row"><b>Failure case and fix</b><span data-fill="k8s_fail"></span></div></details>
-        <div class="proj-links"><a href="#demo">Try the demo</a><a href="https://github.com/manognya-chindam" target="_blank" rel="noopener">Code</a></div>
+        <div class="proj-links"><a href="#demo">Try the demo</a><a href="https://github.com/manognyachindam-14/k8s-ops-agent" target="_blank" rel="noopener">Code</a></div>
         <div class="tags"><span>Python</span><span>LangGraph</span><span>FastAPI</span><span>Kubernetes</span><span>Prometheus</span><span>ELK</span><span>Docker</span></div>
       </div>
       <div class="proj-card" data-reveal>
@@ -271,7 +271,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <div class="proj-flow"><b>Student state</b> → <b>BKT + SM-2</b> → <b>Skill selection</b> → <b>Socratic hints</b></div>
         <p class="proj-desc">Adaptive tutor combining Bayesian Knowledge Tracing and SM-2 spaced repetition, with a Socratic hint agent constrained in code never to reveal answers. A synthetic-student eval showed a 19-point true-mastery lift over a static curriculum on the same practice budget.</p>
         <details class="case"><summary>Design and evaluation</summary><div class="row"><b>Design</b><span>BKT updates mastery after each first attempt, SM-2 schedules reviews, and selection targets the weakest skill. A Socratic hint agent is constrained in code so it cannot reveal answers.</span></div><div class="row"><b>Evaluation</b><span>Synthetic students: 19-point true-mastery lift over a static curriculum on the same practice budget.</span></div><div class="row"><b>Limitation</b><span>Synthetic students are a model of learners, not real ones. Real-student testing is the next step.</span></div></details>
-        <div class="proj-links"><a href="#tutor">Try the demo</a><a href="https://github.com/manognya-chindam" target="_blank" rel="noopener">Code</a></div>
+        <div class="proj-links"><a href="#tutor">Try the demo</a><a href="https://github.com/manognyachindam-14/ai-tutor-agent" target="_blank" rel="noopener">Code</a></div>
         <div class="tags"><span>Python</span><span>LangGraph</span><span>FastAPI</span><span>Bayesian Knowledge Tracing</span></div>
       </div>
       <div class="proj-card" data-reveal>
@@ -279,21 +279,21 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <div class="proj-flow"><b>Documents</b> → <b>Chunk + embed</b> → <b>Semantic search</b> → <b>Cited answer</b></div>
         <p class="proj-desc">RAG system for document Q&amp;A: ingestion, chunking, embedding and semantic search over a vector database, returning citation-backed answers. Served via FastAPI and containerized with Docker.</p>
         <details class="case"><summary>Design and evaluation</summary><div class="row"><b>Design</b><span>Ingestion, chunking, embedding and semantic search over Chroma, with citation-backed answers behind a FastAPI service.</span></div><div class="row"><b>Retrieval recall@k</b><span data-fill="rag_recall"></span></div><div class="row"><b>Chunking comparison</b><span data-fill="rag_chunk"></span></div></details>
-        <div class="proj-links"><a href="https://github.com/manognya-chindam" target="_blank" rel="noopener">Code and architecture docs</a></div>
+        <div class="proj-links"><a href="https://github.com/manognyachindam-14/enterprise-knowledge-assistant" target="_blank" rel="noopener">Code and architecture docs</a></div>
         <div class="tags"><span>Python</span><span>FastAPI</span><span>LangChain</span><span>LlamaIndex</span><span>OpenAI</span><span>Chroma</span><span>Docker</span></div>
       </div>
       <div class="proj-card" data-reveal>
         <div class="proj-top"><span class="proj-name">Multi-Agent Banking Assistant</span><span class="proj-status">Shipped</span></div>
         <div class="proj-flow"><b>Query</b> → <b>Agent mesh</b> → <b>SQL + APIs</b> → <b>Grounded reply</b></div>
         <p class="proj-desc">Handles customer banking queries (loans, policies, fraud checks) with LangGraph orchestrating tool-calling agents that query PostgreSQL and external APIs behind a FastAPI service.</p>
-        <div class="proj-links"><a href="https://github.com/manognya-chindam" target="_blank" rel="noopener">Code</a></div>
+        <div class="proj-links"><a href="https://github.com/manognyachindam-14/banking-assistant" target="_blank" rel="noopener">Code</a></div>
         <div class="tags"><span>Python</span><span>LangGraph</span><span>CrewAI</span><span>FastAPI</span><span>OpenAI</span><span>PostgreSQL</span></div>
       </div>
       <div class="proj-card" data-reveal>
         <div class="proj-top"><span class="proj-name">Customer Churn Prediction Platform</span><span class="proj-status">Shipped</span></div>
         <div class="proj-flow"><b>Features</b> → <b>Model + MLflow</b> → <b>Live prediction</b></div>
         <p class="proj-desc">End-to-end churn pipeline: feature engineering, training and MLflow experiment tracking, served through a FastAPI endpoint for real-time prediction and containerized with Docker.</p>
-        <div class="proj-links"><a href="https://github.com/manognya-chindam" target="_blank" rel="noopener">Code</a></div>
+        <div class="proj-links"><a href="https://github.com/manognyachindam-14/churn-platform" target="_blank" rel="noopener">Code</a></div>
         <div class="tags"><span>Python</span><span>Scikit-learn</span><span>XGBoost</span><span>MLflow</span><span>FastAPI</span><span>Docker</span></div>
       </div>
     </div>
@@ -399,7 +399,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div class="contact-links">
       <a class="link-card" href="mailto:manognachindam.1412@gmail.com"><span class="k">Email</span><span class="v">manognachindam.1412@gmail.com</span></a>
       <a class="link-card" href="tel:+917330858640"><span class="k">Phone</span><span class="v">+91 73308 58640</span></a>
-      <a class="link-card" href="https://github.com/manognya-chindam" target="_blank" rel="noopener"><span class="k">GitHub</span><span class="v">github.com/manognya-chindam</span></a>
+      <a class="link-card" href="https://github.com/manognyachindam-14" target="_blank" rel="noopener"><span class="k">GitHub</span><span class="v">github.com/manognyachindam-14</span></a>
       <a class="link-card" href="https://linkedin.com/in/manognya-chindam" target="_blank" rel="noopener"><span class="k">LinkedIn</span><span class="v">linkedin.com/in/manognya-chindam</span></a>
     </div>
   </div>
@@ -506,7 +506,7 @@ const KB=[
 {k:'skills stack technologies python tools language know',a:'Core stack: Python, FastAPI, SQL and PostgreSQL; LangGraph, LangChain, CrewAI, LlamaIndex and RAG; Docker, Kubernetes, Terraform, Jenkins, Prometheus and ELK; across AWS, Azure and OCI. See the Skills section for the full list.',src:'Skills'},
 {k:'gdpr responsible ai privacy governance guardrails compliance bias',a:'She has working knowledge of UK GDPR and responsible AI, and builds human-approval guardrails and evaluation harnesses into her agent systems.',src:'Resume summary'},
 {k:'experience work history job background intern career affinsys',a:'She is a DevOps Engineer at Affinsys AI (April 2025 to present, converted from intern in October 2025). Earlier she interned in DevOps at MH Cognition, ML at Innomatics Research Labs and Coincent.ai, data analysis at Unified Mentor, and Salesforce administration. She has also tutored AI/ML and Python since 2022.',src:'Experience'},
-{k:'contact email phone reach hire linkedin github',a:'Email manognachindam.1412@gmail.com, phone +91 73308 58640, GitHub github.com/manognya-chindam, LinkedIn linkedin.com/in/manognya-chindam.',src:'Contact'}];
+{k:'contact email phone reach hire linkedin github',a:'Email manognachindam.1412@gmail.com, phone +91 73308 58640, GitHub github.com/manognyachindam-14, LinkedIn linkedin.com/in/manognya-chindam.',src:'Contact'}];
 const STOP=new Set('what who how why when where does did can will her she is are the a an of to in on for and about tell me with has have been was any'.split(' '));
 function local(q){const w=q.toLowerCase().replace(/[^a-z0-9\- ]/g,' ').split(/\s+/).filter(x=>x.length>1&&!STOP.has(x));
  let best=null,bs=0;KB.forEach(e=>{const ks=e.k.split(' ');let sc=0;w.forEach(x=>{if(ks.some(k=>k===x||(x.length>3&&(k.startsWith(x)||x.startsWith(k)))))sc++});if(sc>bs){bs=sc;best=e}});
