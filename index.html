@@ -286,6 +286,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <div class="proj-top"><span class="proj-name">Multi-Agent Banking Assistant</span><span class="proj-status">Shipped</span></div>
         <div class="proj-flow"><b>Query</b> → <b>Agent mesh</b> → <b>SQL + APIs</b> → <b>Grounded reply</b></div>
         <p class="proj-desc">Handles customer banking queries (loans, policies, fraud checks) with LangGraph orchestrating tool-calling agents that query PostgreSQL and external APIs behind a FastAPI service.</p>
+        <details class="case"><summary>Design and evaluation</summary><div class="row"><b>Design</b><span>LangGraph orchestrates tool-calling agents behind a FastAPI service. Agents query PostgreSQL and external APIs to answer loan, policy and fraud-check questions.</span></div><div class="row"><b>Trade-off</b><span>Grounding every reply in database and API results keeps answers checkable, at the cost of needing a tool for each kind of question.</span></div><div class="row"><b>Test queries</b><span data-fill="bank_set"></span></div><div class="row"><b>Answer accuracy</b><span data-fill="bank_acc"></span></div><div class="row"><b>Failure case and fix</b><span data-fill="bank_fail"></span></div></details>
         <div class="proj-links"><a href="https://github.com/manognyachindam-14/banking-assistant" target="_blank" rel="noopener">Code</a></div>
         <div class="tags"><span>Python</span><span>LangGraph</span><span>CrewAI</span><span>FastAPI</span><span>OpenAI</span><span>PostgreSQL</span></div>
       </div>
@@ -293,6 +294,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <div class="proj-top"><span class="proj-name">Customer Churn Prediction Platform</span><span class="proj-status">Shipped</span></div>
         <div class="proj-flow"><b>Features</b> → <b>Model + MLflow</b> → <b>Live prediction</b></div>
         <p class="proj-desc">End-to-end churn pipeline: feature engineering, training and MLflow experiment tracking, served through a FastAPI endpoint for real-time prediction and containerized with Docker.</p>
+        <details class="case"><summary>Design and evaluation</summary><div class="row"><b>Design</b><span>Feature engineering, model training and MLflow experiment tracking, with the trained model wrapped in a FastAPI microservice for real-time prediction and containerized with Docker.</span></div><div class="row"><b>Dataset</b><span data-fill="churn_data"></span></div><div class="row"><b>Best model and metric</b><span data-fill="churn_metric"></span></div><div class="row"><b>Runs compared in MLflow</b><span data-fill="churn_runs"></span></div></details>
         <div class="proj-links"><a href="https://github.com/manognyachindam-14/churn-platform" target="_blank" rel="noopener">Code</a></div>
         <div class="tags"><span>Python</span><span>Scikit-learn</span><span>XGBoost</span><span>MLflow</span><span>FastAPI</span><span>Docker</span></div>
       </div>
@@ -409,7 +411,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
 <script>
 /* ---------- Case-study numbers: fill these in, empty rows stay hidden ---------- */
-const FILL={k8s_set:'',k8s_dx:'',k8s_rem:'',k8s_lat:'',k8s_fail:'',rag_recall:'',rag_chunk:''};
+const FILL={k8s_set:'',k8s_dx:'',k8s_rem:'',k8s_lat:'',k8s_fail:'',rag_recall:'',rag_chunk:'',bank_set:'',bank_acc:'',bank_fail:'',churn_data:'',churn_metric:'',churn_runs:''};
 document.querySelectorAll('[data-fill]').forEach(e=>{const v=FILL[e.dataset.fill];if(v)e.textContent=v;else e.closest('.row').hidden=true});
 
 /* ---------- K8s Ops Agent demo ---------- */
